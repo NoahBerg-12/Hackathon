@@ -27,7 +27,7 @@
 
 ## Über das Projekt
 
-#präsentation
+Präsentation
 
 ### Problem
 
