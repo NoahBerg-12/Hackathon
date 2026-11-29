@@ -28,6 +28,7 @@
 ## Über das Projekt
 
 Präsentation
+[![Präsentation ansehen](vorgeschmack.png)](HIER_DEIN_ONEDRIVE_TEILEN_LINK)
 
 ### Problem
 
