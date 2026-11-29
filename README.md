@@ -28,7 +28,8 @@
 ## Über das Projekt
 
 Präsentation
-[![Präsentation ansehen]()(https://mmsneufelden1-my.sharepoint.com/:p:/r/personal/25mnobe_mms-neufelden_at/Documents/Cybersecurity(Selbst-Erarbeitungsplan)/1.Hackathon/Powerpoint/Pr%C3%A4sentation%20zu%201.Hackathon.pptx?d=w29dd61b66efc4c9789566a3315f8cadf&csf=1&web=1&e=Z0bNeQ)
+[![Präsentation ansehen](<img width="520" height="390" alt="image" src="https://github.com/user-attachments/assets/dac53be8-6066-435b-9c51-39cc2d710b22" />
+)(https://mmsneufelden1-my.sharepoint.com/:p:/r/personal/25mnobe_mms-neufelden_at/Documents/Cybersecurity(Selbst-Erarbeitungsplan)/1.Hackathon/Powerpoint/Pr%C3%A4sentation%20zu%201.Hackathon.pptx?d=w29dd61b66efc4c9789566a3315f8cadf&csf=1&web=1&e=Z0bNeQ)
 
 ### Problem
 
